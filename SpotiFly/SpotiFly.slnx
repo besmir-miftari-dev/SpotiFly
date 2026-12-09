@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="SpotiFly.Application/SpotiFly.Application.csproj" />
+  <Project Path="SpotiFly.Domain/SpotiFly.Domain.csproj" />
+  <Project Path="SpotiFly.Infrastructure/SpotiFly.Infrastructure.csproj" />
   <Project Path="SpotiFly.RestApi/SpotiFly.RestApi.csproj" />
 </Solution>
